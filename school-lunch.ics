@@ -1,208 +1,5 @@
 BEGIN:VCALENDAR
 BEGIN:VEVENT
-SUMMARY:Lunch: Breaded Chicken Tenders & Wheat Roll
-DTSTART;VALUE=DATE:20260902
-DESCRIPTION:Featured Entree(s):\nBreaded Chicken Tenders & Wheat Roll\nBre
- aded Kickin' Nuggets & Wheat Roll\n\nDaily Choices:\nChicken Burger\nHand-
- wrapped Bean & Cheese Burrito\nVeggie Burger [Vegan]\nHome-made Sunbutter 
- & Jelly Sandwich w/ Yogurt\n\nVegetables:\nBaked Fries\nRomaine Lettuce\nB
- aby Carrots\nBlack Beans\n\nFruit:\nPlums/Pluots\n\nMilk:\nFat Free Chocol
- ate Milk\n1% Milk\n\nMisc.:\nKetchup\nHomestyle Ranch Dressing\n
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Lunch: Mozzarella Stuffed Bites with Marinara Dipping Sauce
-DTSTART;VALUE=DATE:20260903
-DESCRIPTION:Featured Entree(s):\nMozzarella Stuffed Bites with Marinara Di
- pping Sauce\n\nDaily Choices:\nChicken Burger\nHome-made Sunbutter & Jelly
-  Sandwich w/ String Cheese\nHand-wrapped Bean & Cheese Burrito\nVeggie Bur
- ger [Vegan]\nHome-made Sunbutter & Jelly Sandwich w/ Yogurt\n\nVegetables:
- \nRomaine Lettuce\nBaby Carrots\nCucumber Slices\n\nFruit:\nFresh Whole Ap
- ples\, Small\n\nMilk:\nFat Free Chocolate Milk\n1% Milk\n\nMisc.:\nKetchup
- \nHomestyle Ranch Dressing\n
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Lunch: Macaroni & Cheese with Wheat Roll
-DTSTART;VALUE=DATE:20260904
-DESCRIPTION:Featured Entree(s):\nMacaroni & Cheese with Wheat Roll\n\nDail
- y Choices:\nChicken Burger\nHome-made Sunbutter & Jelly Sandwich w/ String
-  Cheese\nHand-wrapped Bean & Cheese Burrito\nVeggie Burger [Vegan]\nHome-m
- ade Sunbutter & Jelly Sandwich w/ Yogurt\n\nVegetables:\nSteamed Broccoli\
- nRomaine Lettuce\nBlack Beans\nCrunchy Veggies\n\nFruit:\nFresh Fruit Vari
- ety\n\nMilk:\nFat Free Chocolate Milk\n1% Milk\n\nMisc.:\nKetchup\nHomesty
- le Ranch Dressing\n
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Lunch: Mandarin Orange Chicken w/ Brown Rice
-DTSTART;VALUE=DATE:20260908
-DESCRIPTION:Featured Entree(s):\nMandarin Orange Chicken w/ Brown Rice\n\n
- Daily Choices:\nChicken Burger\nHand-wrapped Bean & Cheese Burrito\nVeggie
-  Burger [Vegan]\nHome-made Sunbutter & Jelly Sandwich w/ Yogurt\n\nVegetab
- les:\nGreen Beans\nRomaine Lettuce\nCucumber Slices\nCherry Tomatoes\n\nFr
- uit:\nApple Slices\n\nMilk:\nFat Free Chocolate Milk\n1% Milk\n\nMisc.:\nK
- etchup\nHomestyle Ranch Dressing\n
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Lunch: Dutch Waffle w/ Warm Cinnamon Apples & Cheese Omelet
-DTSTART;VALUE=DATE:20260909
-DESCRIPTION:Featured Entree(s):\nDutch Waffle w/ Warm Cinnamon Apples & Ch
- eese Omelet\n\nDaily Choices:\nChicken Burger\nHand-wrapped Bean & Cheese 
- Burrito\nVeggie Burger [Vegan]\nHome-made Sunbutter & Jelly Sandwich w/ Yo
- gurt\n\nVegetables:\nRomaine Lettuce\nCherry Tomatoes\nBlack Beans\n\nFrui
- t:\nPlums/Pluots\n\nMilk:\nFat Free Chocolate Milk\n1% Milk\n\nMisc.:\nKet
- chup\nHomestyle Ranch Dressing\n
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Lunch: Cheese Pizza Slice
-DTSTART;VALUE=DATE:20260910
-DESCRIPTION:Featured Entree(s):\nCheese Pizza Slice\n\nDaily Choices:\nChi
- cken Burger\nHand-wrapped Bean & Cheese Burrito\nVeggie Burger [Vegan]\nHo
- me-made Sunbutter & Jelly Sandwich w/ Yogurt\n\nVegetables:\nRomaine Lettu
- ce\nSweet Corn\nBaby Carrots\n\nFruit:\nSliced Pears\n\nMilk:\nFat Free Ch
- ocolate Milk\n1% Milk\n\nMisc.:\nKetchup\nHomestyle Ranch Dressing\n
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Lunch: Italian Meatballs w/ Penne Pasta & Garlic Bread
-DTSTART;VALUE=DATE:20260911
-DESCRIPTION:Featured Entree(s):\nItalian Meatballs w/ Penne Pasta & Garlic
-  Bread\n\nDaily Choices:\nChicken Burger\nHand-wrapped Bean & Cheese Burri
- to\nVeggie Burger [Vegan]\nHome-made Sunbutter & Jelly Sandwich w/ Yogurt\
- n\nVegetables:\nRomaine Lettuce\nBlack Beans\nSweet Corn\n\nFruit:\nFresh 
- Fruit Variety\n\nMilk:\nFat Free Chocolate Milk\n1% Milk\n\nMisc.:\nKetchu
- p\nHomestyle Ranch Dressing\n
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Lunch: Roasted Chicken Drumstick w/ Wheat Roll
-DTSTART;VALUE=DATE:20260914
-DESCRIPTION:Featured Entree(s):\nRoasted Chicken Drumstick w/ Wheat Roll\n
- Breaded Kickin' Nuggets & Wheat Roll\n\nDaily Choices:\nChicken Burger\nHa
- nd-wrapped Bean & Cheese Burrito\nHome-made Sunbutter & Jelly Sandwich w/ 
- Yogurt\nVeggie Burger [Vegan]\n\nVegetables:\nMashed Potatoes\nRomaine Let
- tuce\nCucumber Slices\nCherry Tomatoes\n\nFruit:\nApple Slices\n\nMilk:\nF
- at Free Chocolate Milk\n1% Milk\n\nMisc.:\nKetchup\nHomestyle Ranch Dressi
- ng\n
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Lunch: Chicken & Vegetable Dumplings with Teriyaki Glaze & Fried R
- ice
-DTSTART;VALUE=DATE:20260915
-DESCRIPTION:Featured Entree(s):\nChicken & Vegetable Dumplings with Teriya
- ki Glaze & Fried Rice\n\nDaily Choices:\nChicken Burger\nHand-wrapped Bean
-  & Cheese Burrito\nVeggie Burger [Vegan]\nHome-made Sunbutter & Jelly Sand
- wich w/ Yogurt\n\nVegetables:\nRomaine Lettuce\nCucumber Slices\nBaby Carr
- ots\n\nFruit:\nPlums/Pluots\n\nMilk:\nFat Free Chocolate Milk\n1% Milk\n\n
- Misc.:\nKetchup\nHomestyle Ranch Dressing\n
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Lunch: Ricotta & Mozzarella Stuffed Lasagna & Garlic Bread
-DTSTART;VALUE=DATE:20260916
-DESCRIPTION:Featured Entree(s):\nRicotta & Mozzarella Stuffed Lasagna & Ga
- rlic Bread\n\nDaily Choices:\nChicken Burger\nHand-wrapped Bean & Cheese B
- urrito\nVeggie Burger [Vegan]\nHome-made Sunbutter & Jelly Sandwich w/ Yog
- urt\n\nVegetables:\nRomaine Lettuce\nCherry Tomatoes\nBlack Beans\n\nFruit
- :\nGrapes \n\nMilk:\nFat Free Chocolate Milk\n1% Milk\n\nMisc.:\nKetchup\n
- Homestyle Ranch Dressing\n
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Lunch: Cheesy Garlic Rippers w/ Marinara Dipping Sauce
-DTSTART;VALUE=DATE:20260917
-DESCRIPTION:Featured Entree(s):\nCheesy Garlic Rippers w/ Marinara Dipping
-  Sauce\n\nDaily Choices:\nChicken Burger\nHand-wrapped Bean & Cheese Burri
- to\nVeggie Burger [Vegan]\nHome-made Sunbutter & Jelly Sandwich w/ Yogurt\
- n\nVegetables:\nRomaine Lettuce\nBlack Beans\nSweet Corn\n\nFruit:\nOrange
-  Wedges\n\nMilk:\nFat Free Chocolate Milk\n1% Milk\n\nMisc.:\nKetchup\nHom
- estyle Ranch Dressing\n
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Lunch: Chicken Corndog
-DTSTART;VALUE=DATE:20260918
-DESCRIPTION:Featured Entree(s):\nChicken Corndog\n\nDaily Choices:\nChicke
- n Burger\nHand-wrapped Bean & Cheese Burrito\nVeggie Burger [Vegan]\nHome-
- made Sunbutter & Jelly Sandwich w/ Yogurt\n\nVegetables:\nBaked Fries\nRom
- aine Lettuce\nCrunchy Veggies\nRed/Orange Vegetables\n\nFruit:\nFresh Frui
- t Variety\n\nMilk:\nFat Free Chocolate Milk\n1% Milk\n\nMisc.:\nKetchup\nH
- omestyle Ranch Dressing\n
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Lunch: Chicken Alfredo w/ Penne Pasta & Garlic Bread
-DTSTART;VALUE=DATE:20260921
-DESCRIPTION:Featured Entree(s):\nChicken Alfredo w/ Penne Pasta & Garlic B
- read\nVegetarian Alfredo w/ Penne Pasta & Garlic Bread\n\nDaily Choices:\n
- Chicken Burger\nHand-wrapped Bean & Cheese Burrito\nHome-made Sunbutter & 
- Jelly Sandwich w/ Yogurt\nVeggie Burger [Vegan]\n\nVegetables:\nRomaine Le
- ttuce\nCucumber Slices\nCherry Tomatoes\n\nFruit:\nApple Slices\n\nMilk:\n
- Fat Free Chocolate Milk\n1% Milk\n\nMisc.:\nKetchup\nHomestyle Ranch Dress
- ing\n
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Lunch: Gluten Free Teriyaki Chicken with Brown Rice
-DTSTART;VALUE=DATE:20260922
-DESCRIPTION:Featured Entree(s):\nGluten Free Teriyaki Chicken with Brown R
- ice\n\nDaily Choices:\nChicken Burger\nHand-wrapped Bean & Cheese Burrito\
- nVeggie Burger [Vegan]\nHome-made Sunbutter & Jelly Sandwich w/ Yogurt\n\n
- Vegetables:\nSteamed Broccoli\nRomaine Lettuce\nCucumber Slices\nBaby Carr
- ots\n\nFruit:\nPlums/Pluots\n\nMilk:\nFat Free Chocolate Milk\n1% Milk\n\n
- Misc.:\nKetchup\nHomestyle Ranch Dressing\n
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Lunch: French Toast Sticks with Strawberry Compote & Cheese Omelet
-DTSTART;VALUE=DATE:20260923
-DESCRIPTION:Featured Entree(s):\nFrench Toast Sticks with Strawberry Compo
- te & Cheese Omelet\n\nDaily Choices:\nChicken Burger\nHand-wrapped Bean & 
- Cheese Burrito\nVeggie Burger [Vegan]\nHome-made Sunbutter & Jelly Sandwic
- h w/ Yogurt\n\nVegetables:\nRomaine Lettuce\nCherry Tomatoes\nBlack Beans\
- n\nFruit:\nGrapes \n\nMilk:\nFat Free Chocolate Milk\n1% Milk\n\nMisc.:\nK
- etchup\nHomestyle Ranch Dressing\n
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Lunch: Grilled Cheese Sandwich
-DTSTART;VALUE=DATE:20260924
-DESCRIPTION:Featured Entree(s):\nGrilled Cheese Sandwich\n\nDaily Choices:
- \nChicken Burger\nHand-wrapped Bean & Cheese Burrito\nVeggie Burger [Vegan
- ]\nHome-made Sunbutter & Jelly Sandwich w/ Yogurt\n\nVegetables:\nRomaine 
- Lettuce\nSweet Corn\nBlack Beans\n\nFruit:\nOrange Wedges\n\nMilk:\nFat Fr
- ee Chocolate Milk\n1% Milk\n\nMisc.:\nKetchup\nHomestyle Ranch Dressing\n
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Lunch: Cheeseburger
-DTSTART;VALUE=DATE:20260925
-DESCRIPTION:Featured Entree(s):\nCheeseburger\n\nDaily Choices:\nChicken B
- urger\nHand-wrapped Bean & Cheese Burrito\nVeggie Burger [Vegan]\nHome-mad
- e Sunbutter & Jelly Sandwich w/ Yogurt\n\nVegetables:\nPotato Smiles\nRoma
- ine Lettuce\nRed/Orange Vegetables\nCrunchy Veggies\n\nFruit:\nFresh Fruit
-  Variety\n\nMilk:\nFat Free Chocolate Milk\n1% Milk\n\nMisc.:\nKetchup\nHo
- mestyle Ranch Dressing\n
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Lunch: Breaded Chicken Tenders & Wheat Roll
-DTSTART;VALUE=DATE:20260928
-DESCRIPTION:Featured Entree(s):\nBreaded Chicken Tenders & Wheat Roll\nBre
- aded Kickin' Tenders & Wheat Roll\n\nDaily Choices:\nChicken Burger\nHand-
- wrapped Bean & Cheese Burrito\nHome-made Sunbutter & Jelly Sandwich w/ Yog
- urt\n\nVegetables:\nBaked Fries\nRomaine Lettuce\nCucumber Slices\nCherry 
- Tomatoes\n\nFruit:\nApple Slices\n\nMilk:\nFat Free Chocolate Milk\n1% Mil
- k\n\nMisc.:\nKetchup\nHomestyle Ranch Dressing\n
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Lunch: Homemade Savory Butter Chicken with WG Flatbread
-DTSTART;VALUE=DATE:20260929
-DESCRIPTION:Featured Entree(s):\nHomemade Savory Butter Chicken with WG Fl
- atbread\nHomemade Savory Butter Chickpeas with WG Flatbread\n\nDaily Choic
- es:\nChicken Burger\nHand-wrapped Bean & Cheese Burrito\nHome-made Sunbutt
- er & Jelly Sandwich w/ Yogurt\n\nVegetables:\nRomaine Lettuce\nCucumber Sl
- ices\nBaby Carrots\n\nFruit:\nPlums/Pluots\n\nMilk:\nFat Free Chocolate Mi
- lk\n1% Milk\n\nMisc.:\nKetchup\nHomestyle Ranch Dressing\n
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Lunch: Macaroni & Cheese with Wheat Roll
-DTSTART;VALUE=DATE:20260930
-DESCRIPTION:Featured Entree(s):\nMacaroni & Cheese with Wheat Roll\n\nDail
- y Choices:\nChicken Burger\nHand-wrapped Bean & Cheese Burrito\nVeggie Bur
- ger [Vegan]\nHome-made Sunbutter & Jelly Sandwich w/ Yogurt\n\nVegetables:
- \nSteamed Broccoli\nRomaine Lettuce\nCherry Tomatoes\nEdamame\n\nFruit:\nG
- rapes \n\nMilk:\nFat Free Chocolate Milk\n1% Milk\n\nMisc.:\nKetchup\nHome
- style Ranch Dressing\n
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Lunch: Mozzarella Stuffed Bites with Marinara Dipping Sauce
 DTSTART;VALUE=DATE:20261001
 DESCRIPTION:Featured Entree(s):\nMozzarella Stuffed Bites with Marinara Di
@@ -227,10 +24,10 @@ SUMMARY:Lunch: Crispy Alaskan Pollock Nuggets & Whole Wheat Roll
 DTSTART;VALUE=DATE:20261005
 DESCRIPTION:Lunch Entree:\nCrispy Alaskan Pollock Nuggets & Whole Wheat Ro
  ll\nBreaded Kickin' Tenders & Wheat Roll\nChicken Burger\nHand-wrapped Bea
- n & Cheese Burrito\nHome-made Sunbutter & Jelly Sandwich w/ Yogurt\n\nVege
- tables:\nBaked Fries\nRomaine Lettuce\nCherry Tomatoes\nBaby Carrots\n\nFr
- uit:\nApple Slices\n\nMilk:\nFat Free Chocolate Milk\n1% Milk\n\nMisc.:\nK
- etchup\nHomestyle Ranch Dressing\n
+ n & Cheese Burrito\nHome-made Sunbutter & Jelly Sandwich w/ Yogurt\nVeggie
+  Burger [Vegan]\n\nVegetables:\nBaked Fries\nRomaine Lettuce\nCherry Tomat
+ oes\nBaby Carrots\n\nFruit:\nApple Slices\n\nMilk:\nFat Free Chocolate Mil
+ k\n1% Milk\n\nMisc.:\nKetchup\nHomestyle Ranch Dressing\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Lunch: Mandarin Orange Chicken w/ Brown Rice
@@ -391,9 +188,9 @@ DTSTART;VALUE=DATE:20261028
 DESCRIPTION:Featured Entree(s):\nMacaroni & Cheese with Wheat Roll\n\nDail
  y Choices:\nChicken Burger\nHand-wrapped Bean & Cheese Burrito\nVeggie Bur
  ger [Vegan]\nHome-made Sunbutter & Jelly Sandwich w/ Yogurt\n\nVegetables:
- \nSteamed Broccoli\nRomaine Lettuce\nEdamame\nCelery\n\nFruit:\nGrapes \n\
- nMilk:\nFat Free Chocolate Milk\n1% Milk\n\nMisc.:\nKetchup\nHomestyle Ran
- ch Dressing\n
+ \nSteamed Broccoli\nRomaine Lettuce\nEdamame\nCelery\n\nFruit:\nOrange Wed
+ ges\n\nMilk:\nFat Free Chocolate Milk\n1% Milk\n\nMisc.:\nKetchup\nHomesty
+ le Ranch Dressing\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Lunch: Mozzarella Stuffed Bites with Marinara Dipping Sauce
@@ -414,5 +211,343 @@ DESCRIPTION:Featured Entree(s):\nBeef & Bean Nachos w/ Corn Tortilla Chips
  r & Jelly Sandwich w/ Yogurt\n\nVegetables:\nRomaine Lettuce\nCrunchy Vegg
  ies\nAssorted Vegetables\n\nFruit:\nFresh Fruit Variety\n\nMilk:\nFat Free
   Chocolate Milk\n1% Milk\n\nMisc.:\nKetchup\nHomestyle Ranch Dressing\n
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lunch: Crispy Alaskan Pollock Nuggets & Whole Wheat Roll
+DTSTART;VALUE=DATE:20261102
+DESCRIPTION:Featured Entree(s):\nCrispy Alaskan Pollock Nuggets & Whole Wh
+ eat Roll\nBreaded Kickin' Tenders & Wheat Roll\n\nDaily Choices:\nChicken 
+ Burger\nHand-wrapped Bean & Cheese Burrito\nHome-made Sunbutter & Jelly Sa
+ ndwich w/ Yogurt\nVeggie Burger [Vegan]\n\nVegetables:\nBaked Fries\nRomai
+ ne Lettuce\nBaby Carrots\nCucumber Slices\n\nFruit:\nApple Slices\nFresh W
+ hole Apples\, Small\n\nMilk:\nFat Free Chocolate Milk\n1% Milk\n\nMisc.:\n
+ Ketchup\nHomestyle Ranch Dressing\nMustard Packet\n
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lunch: Mandarin Orange Chicken w/ Brown Rice
+DTSTART;VALUE=DATE:20261103
+DESCRIPTION:Featured Entree(s):\nMandarin Orange Chicken w/ Brown Rice\n\n
+ Daily Choices:\nChicken Burger\nHand-wrapped Bean & Cheese Burrito\nVeggie
+  Burger [Vegan]\nHome-made Sunbutter & Jelly Sandwich w/ Yogurt\n\nVegetab
+ les:\nGreen Beans\nCucumber Slices\nRomaine Lettuce\nBlack Beans\n\nFruit:
+ \nGrapes\nFresh Whole Apples\, Small\n\nMilk:\nFat Free Chocolate Milk\n1%
+  Milk\n\nMisc.:\nKetchup\nHomestyle Ranch Dressing\nMustard Packet\n
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lunch: Dutch Waffle w/ Warm Cinnamon Apples & Cheese Omelet
+DTSTART;VALUE=DATE:20261104
+DESCRIPTION:Featured Entree(s):\nDutch Waffle w/ Warm Cinnamon Apples & Ch
+ eese Omelet\n\nDaily Choices:\nChicken Burger\nHand-wrapped Bean & Cheese 
+ Burrito\nVeggie Burger [Vegan]\nHome-made Sunbutter & Jelly Sandwich w/ Yo
+ gurt\n\nVegetables:\nRomaine Lettuce\nBaby Carrots\nSweet Corn\n\nFruit:\n
+ Tangerine/Mandarin Oranges\nFresh Whole Apples\, Small\n\nMilk:\nFat Free 
+ Chocolate Milk\n1% Milk\n\nMisc.:\nKetchup\nHomestyle Ranch Dressing\nMust
+ ard Packet\n
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lunch: Cheese Pizza Slice
+DTSTART;VALUE=DATE:20261105
+DESCRIPTION:Featured Entree(s):\nCheese Pizza Slice\n\nDaily Choices:\nChi
+ cken Burger\nHand-wrapped Bean & Cheese Burrito\nVeggie Burger [Vegan]\nHo
+ me-made Sunbutter & Jelly Sandwich w/ Yogurt\n\nVegetables:\nRomaine Lettu
+ ce\nBaby Carrots\nBlack Beans\n\nFruit:\nSliced Pears\nFresh Whole Apples\
+ , Small\n\nMilk:\nFat Free Chocolate Milk\n1% Milk\n\nMisc.:\nKetchup\nHom
+ estyle Ranch Dressing\nMustard Packet\n
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lunch: Turkey Hot Dog
+DTSTART;VALUE=DATE:20261106
+DESCRIPTION:Featured Entree(s):\nTurkey Hot Dog\n\nDaily Choices:\nChicken
+  Burger\nHand-wrapped Bean & Cheese Burrito\nVeggie Burger [Vegan]\nHome-m
+ ade Sunbutter & Jelly Sandwich w/ Yogurt\n\nVegetables:\nTater Gems\nRomai
+ ne Lettuce\nCrunchy Veggies\nAssorted Vegetables\n\nFruit:\nFresh Fruit Va
+ riety\nFresh Whole Apples\, Small\n\nMilk:\nFat Free Chocolate Milk\n1% Mi
+ lk\n\nMisc.:\nMustard Packet\nKetchup\nHomestyle Ranch Dressing\n
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lunch: Roasted Chicken Drumstick w/ Wheat Roll
+DTSTART;VALUE=DATE:20261109
+DESCRIPTION:Featured Entree(s):\nRoasted Chicken Drumstick w/ Wheat Roll\n
+ Breaded Kickin' Nuggets & Wheat Roll\n\nDaily Choices:\nChicken Burger\nHa
+ nd-wrapped Bean & Cheese Burrito\nHome-made Sunbutter & Jelly Sandwich w/ 
+ Yogurt\nVeggie Burger [Vegan]\n\nVegetables:\nMashed Potatoes\nRomaine Let
+ tuce\nBaby Carrots\nCucumber Slices\n\nFruit:\nApple Slices\nFresh Whole A
+ pples\, Small\n\nMilk:\nFat Free Chocolate Milk\n1% Milk\n\nMisc.:\nKetchu
+ p\nHomestyle Ranch Dressing\nMustard Packet\n
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lunch: Chicken & Vegetable Dumplings with Teriyaki Glaze & Fried R
+ ice
+DTSTART;VALUE=DATE:20261110
+DESCRIPTION:Featured Entree(s):\nChicken & Vegetable Dumplings with Teriya
+ ki Glaze & Fried Rice\n\nDaily Choices:\nChicken Burger\nHand-wrapped Bean
+  & Cheese Burrito\nVeggie Burger [Vegan]\nHome-made Sunbutter & Jelly Sand
+ wich w/ Yogurt\n\nVegetables:\nRomaine Lettuce\nCucumber Slices\nBlack Bea
+ ns\n\nFruit:\nGrapes\nFresh Whole Apples\, Small\n\nMilk:\nFat Free Chocol
+ ate Milk\n1% Milk\n\nMisc.:\nKetchup\nHomestyle Ranch Dressing\nMustard Pa
+ cket\n
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lunch: Cheesy Garlic Rippers w/ Marinara Dipping Sauce
+DTSTART;VALUE=DATE:20261112
+DESCRIPTION:Featured Entree(s):\nCheesy Garlic Rippers w/ Marinara Dipping
+  Sauce\n\nDaily Choices:\nChicken Burger\nHand-wrapped Bean & Cheese Burri
+ to\nVeggie Burger [Vegan]\nHome-made Sunbutter & Jelly Sandwich w/ Yogurt\
+ n\nVegetables:\nRomaine Lettuce\nBlack Beans\nBaby Carrots\n\nFruit:\nSlic
+ ed Pears\nFresh Whole Apples\, Small\n\nMilk:\nFat Free Chocolate Milk\n1%
+  Milk\n\nMisc.:\nKetchup\nHomestyle Ranch Dressing\nMustard Packet\n
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lunch: Chicken Corndog
+DTSTART;VALUE=DATE:20261113
+DESCRIPTION:Featured Entree(s):\nChicken Corndog\n\nDaily Choices:\nChicke
+ n Burger\nHand-wrapped Bean & Cheese Burrito\nVeggie Burger [Vegan]\nHome-
+ made Sunbutter & Jelly Sandwich w/ Yogurt\n\nVegetables:\nBaked Fries\nRom
+ aine Lettuce\nCrunchy Veggies\nRed/Orange Vegetables\n\nFruit:\nFresh Frui
+ t Variety\nFresh Whole Apples\, Small\n\nMilk:\nFat Free Chocolate Milk\n1
+ % Milk\n\nMisc.:\nKetchup\nHomestyle Ranch Dressing\nMustard Packet\n
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lunch: Chicken Alfredo w/ Penne Pasta & Garlic Bread
+DTSTART;VALUE=DATE:20261116
+DESCRIPTION:Featured Entree(s):\nChicken Alfredo w/ Penne Pasta & Garlic B
+ read\nVegetarian Alfredo w/ Penne Pasta & Garlic Bread\n\nDaily Choices:\n
+ Chicken Burger\nHand-wrapped Bean & Cheese Burrito\nHome-made Sunbutter & 
+ Jelly Sandwich w/ Yogurt\nVeggie Burger [Vegan]\n\nVegetables:\nRomaine Le
+ ttuce\nCucumber Slices\nBaby Carrots\n\nFruit:\nApple Slices\nFresh Whole 
+ Apples\, Small\n\nMilk:\nFat Free Chocolate Milk\n1% Milk\n\nMisc.:\nKetch
+ up\nHomestyle Ranch Dressing\nMustard Packet\n
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lunch: Gluten Free Teriyaki Chicken with Brown Rice
+DTSTART;VALUE=DATE:20261117
+DESCRIPTION:Featured Entree(s):\nGluten Free Teriyaki Chicken with Brown R
+ ice\n\nDaily Choices:\nChicken Burger\nHand-wrapped Bean & Cheese Burrito\
+ nVeggie Burger [Vegan]\nHome-made Sunbutter & Jelly Sandwich w/ Yogurt\n\n
+ Vegetables:\nSteamed Broccoli\nRomaine Lettuce\nCucumber Slices\nBlack Bea
+ ns\n\nFruit:\nGrapes\nFresh Whole Apples\, Small\n\nMilk:\nFat Free Chocol
+ ate Milk\n1% Milk\n\nMisc.:\nKetchup\nHomestyle Ranch Dressing\nMustard Pa
+ cket\n
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lunch: French Toast Sticks with Strawberry Compote & Cheese Omelet
+DTSTART;VALUE=DATE:20261118
+DESCRIPTION:Featured Entree(s):\nFrench Toast Sticks with Strawberry Compo
+ te & Cheese Omelet\n\nDaily Choices:\nChicken Burger\nHand-wrapped Bean & 
+ Cheese Burrito\nVeggie Burger [Vegan]\nHome-made Sunbutter & Jelly Sandwic
+ h w/ Yogurt\n\nVegetables:\nRomaine Lettuce\nBaby Carrots\nSweet Corn\n\nF
+ ruit:\nTangerine/Mandarin Oranges\nFresh Whole Apples\, Small\n\nMilk:\nFa
+ t Free Chocolate Milk\n1% Milk\n\nMisc.:\nKetchup\nHomestyle Ranch Dressin
+ g\nMustard Packet\n
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lunch: Grilled Cheese Sandwich
+DTSTART;VALUE=DATE:20261119
+DESCRIPTION:Featured Entree(s):\nGrilled Cheese Sandwich\n\nDaily Choices:
+ \nChicken Burger\nHand-wrapped Bean & Cheese Burrito\nVeggie Burger [Vegan
+ ]\nHome-made Sunbutter & Jelly Sandwich w/ Yogurt\n\nVegetables:\nRomaine 
+ Lettuce\nBaby Carrots\nBlack Beans\n\nFruit:\nSliced Pears\nFresh Whole Ap
+ ples\, Small\n\nMilk:\nFat Free Chocolate Milk\n1% Milk\n\nMisc.:\nKetchup
+ \nHomestyle Ranch Dressing\nMustard Packet\n
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lunch: Chicken Burger
+DTSTART;VALUE=DATE:20261120
+DESCRIPTION:Featured Entree(s):\nKitchen's Choice\n\nDaily Choices:\nChick
+ en Burger\nHand-wrapped Bean & Cheese Burrito\nVeggie Burger [Vegan]\nHome
+ -made Sunbutter & Jelly Sandwich w/ Yogurt\n\nVegetables:\nRomaine Lettuce
+ \nSweet Corn\nCrunchy Veggies\n\nFruit:\nFresh Fruit Variety\nFresh Whole 
+ Apples\, Small\n\nMilk:\nFat Free Chocolate Milk\n1% Milk\n\nMisc.:\nKetch
+ up\nHomestyle Ranch Dressing\nMustard Packet\n
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lunch: Cheeseburger
+DTSTART;VALUE=DATE:20261123
+DESCRIPTION:Featured Entree(s):\nCheeseburger\n\nDaily Choices:\nChicken B
+ urger\nHand-wrapped Bean & Cheese Burrito\nHome-made Sunbutter & Jelly San
+ dwich w/ Yogurt\nVeggie Burger [Vegan]\n\nVegetables:\nPotato Smiles\nRoma
+ ine Lettuce\nCucumber Slices\nBaby Carrots\n\nFruit:\nApple Slices\nFresh 
+ Whole Apples\, Small\n\nMilk:\nFat Free Chocolate Milk\n1% Milk\n\nMisc.:\
+ nKetchup\nHomestyle Ranch Dressing\nMustard Packet\n
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lunch: Turkey & Gravy with Whole Grain Biscuit
+DTSTART;VALUE=DATE:20261124
+DESCRIPTION:Featured Entree(s):\nTurkey & Gravy with Whole Grain Biscuit\n
+ Breaded Kickin' Nuggets & WG Biscuit\n\nDaily Choices:\nChicken Burger\nHa
+ nd-wrapped Bean & Cheese Burrito\nHome-made Sunbutter & Jelly Sandwich w/ 
+ Yogurt\nVeggie Burger [Vegan]\n\nVegetables:\nMashed Potatoes\nRomaine Let
+ tuce\nBlack Beans\nCucumber Slices\n\nFruit:\nGrapes\nFresh Whole Apples\,
+  Small\n\nMilk:\nFat Free Chocolate Milk\n1% Milk\n\nMisc.:\nKetchup\nHome
+ style Ranch Dressing\nMustard Packet\n
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lunch: Chicken Burger
+DTSTART;VALUE=DATE:20261125
+DESCRIPTION:Featured Entree(s):\nKitchen's Choice\n\nDaily Choices:\nChick
+ en Burger\nHand-wrapped Bean & Cheese Burrito\nVeggie Burger [Vegan]\nHome
+ -made Sunbutter & Jelly Sandwich w/ Yogurt\n\nVegetables:\nRomaine Lettuce
+ \nBaby Carrots\nBlack Beans\n\nFruit:\nFresh Fruit Variety\nFresh Whole Ap
+ ples\, Small\n\nMilk:\nFat Free Chocolate Milk\n1% Milk\n\nMisc.:\nKetchup
+ \nHomestyle Ranch Dressing\nMustard Packet\n
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lunch: Breaded Chicken Tenders & Wheat Roll
+DTSTART;VALUE=DATE:20261130
+DESCRIPTION:Featured Entree(s):\nBreaded Chicken Tenders & Wheat Roll\nBre
+ aded Kickin' Nuggets & Wheat Roll\n\nDaily Choices:\nChicken Burger\nHand-
+ wrapped Bean & Cheese Burrito\nHome-made Sunbutter & Jelly Sandwich w/ Yog
+ urt\nVeggie Burger [Vegan]\n\nVegetables:\nBaked Fries\nRomaine Lettuce\nB
+ aby Carrots\nSweet Corn\n\nFruit:\nSliced Yellow Peaches\nFresh Whole Appl
+ es\, Small\n\nMilk:\nFat Free Chocolate Milk\n1% Milk\n\nMisc.:\nKetchup\n
+ Homestyle Ranch Dressing\nMustard Packet\n
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lunch: Homemade Savory Butter Chicken with WG Flatbread
+DTSTART;VALUE=DATE:20261201
+DESCRIPTION:Featured Entree(s):\nHomemade Savory Butter Chicken with WG Fl
+ atbread\nHomemade Savory Butter Chickpeas with WG Flatbread\n\nDaily Choic
+ es:\nChicken Burger\nHand-wrapped Bean & Cheese Burrito\nVeggie Burger [Ve
+ gan]\nHome-made Sunbutter & Jelly Sandwich w/ Yogurt\n\nVegetables:\nRomai
+ ne Lettuce\nFresh Spinach\nBaby Carrots\n\nFruit:\nApple Slices\nFresh Who
+ le Apples\, Small\n\nMilk:\nFat Free Chocolate Milk\n1% Milk\n\nMisc.:\nKe
+ tchup\nHomestyle Ranch Dressing\nMustard Packet\n
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lunch: Macaroni & Cheese with Wheat Roll
+DTSTART;VALUE=DATE:20261202
+DESCRIPTION:Featured Entree(s):\nMacaroni & Cheese with Wheat Roll\n\nDail
+ y Choices:\nChicken Burger\nHand-wrapped Bean & Cheese Burrito\nVeggie Bur
+ ger [Vegan]\nHome-made Sunbutter & Jelly Sandwich w/ Yogurt\n\nVegetables:
+ \nSteamed Broccoli\nRomaine Lettuce\nFresh Spinach\nEdamame\n\nFruit:\nOra
+ nge Wedges\nFresh Whole Apples\, Small\n\nMilk:\nFat Free Chocolate Milk\n
+ 1% Milk\n\nMisc.:\nKetchup\nHomestyle Ranch Dressing\nMustard Packet\n
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lunch: Mozzarella Stuffed Bites with Marinara Dipping Sauce
+DTSTART;VALUE=DATE:20261203
+DESCRIPTION:Featured Entree(s):\nMozzarella Stuffed Bites with Marinara Di
+ pping Sauce\n\nDaily Choices:\nChicken Burger\nHand-wrapped Bean & Cheese 
+ Burrito\nVeggie Burger [Vegan]\nHome-made Sunbutter & Jelly Sandwich w/ Yo
+ gurt\n\nVegetables:\nRomaine Lettuce\nBaby Carrots\nEdamame\n\nFruit:\nSli
+ ced Pears\nFresh Whole Apples\, Small\n\nMilk:\nFat Free Chocolate Milk\n1
+ % Milk\n\nMisc.:\nKetchup\nHomestyle Ranch Dressing\nMustard Packet\n
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lunch: Beef & Bean Nachos w/ Corn Tortilla Chips
+DTSTART;VALUE=DATE:20261204
+DESCRIPTION:Featured Entree(s):\nBeef & Bean Nachos w/ Corn Tortilla Chips
+ \nBean & Cheese Nachos w/ Corn Tortilla Chips\n\nDaily Choices:\nChicken B
+ urger\nHand-wrapped Bean & Cheese Burrito\nVeggie Burger [Vegan]\nHome-mad
+ e Sunbutter & Jelly Sandwich w/ Yogurt\n\nVegetables:\nRomaine Lettuce\nCr
+ unchy Veggies\nAssorted Vegetables\n\nFruit:\nFresh Fruit Variety\nFresh W
+ hole Apples\, Small\n\nMilk:\nFat Free Chocolate Milk\n1% Milk\n\nMisc.:\n
+ Ketchup\nHomestyle Ranch Dressing\nSalsa\nMustard Packet\n
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lunch: Crispy Alaskan Pollock Nuggets & Whole Wheat Roll
+DTSTART;VALUE=DATE:20261207
+DESCRIPTION:Featured Entree(s):\nCrispy Alaskan Pollock Nuggets & Whole Wh
+ eat Roll\nBreaded Kickin' Tenders & Wheat Roll\n\nDaily Choices:\nChicken 
+ Burger\nHand-wrapped Bean & Cheese Burrito\nHome-made Sunbutter & Jelly Sa
+ ndwich w/ Yogurt\nVeggie Burger [Vegan]\n\nVegetables:\nBaked Fries\nRomai
+ ne Lettuce\nFresh Spinach\nBaby Carrots\n\nFruit:\nApple Slices\nFresh Who
+ le Apples\, Small\n\nMilk:\nFat Free Chocolate Milk\n1% Milk\n\nMisc.:\nKe
+ tchup\nHomestyle Ranch Dressing\nMustard Packet\n
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lunch: Mandarin Orange Chicken w/ Brown Rice
+DTSTART;VALUE=DATE:20261208
+DESCRIPTION:Featured Entree(s):\nMandarin Orange Chicken w/ Brown Rice\n\n
+ Daily Choices:\nChicken Burger\nHand-wrapped Bean & Cheese Burrito\nVeggie
+  Burger [Vegan]\nHome-made Sunbutter & Jelly Sandwich w/ Yogurt\n\nVegetab
+ les:\nGreen Beans\nRomaine Lettuce\nFresh Spinach\nEdamame\n\nFruit:\nSlic
+ ed Yellow Peaches\nFresh Whole Apples\, Small\n\nMilk:\nFat Free Chocolate
+  Milk\n1% Milk\n\nMisc.:\nKetchup\nHomestyle Ranch Dressing\nMustard Packe
+ t\n
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lunch: Dutch Waffle w/ Warm Cinnamon Apples & Cheese Omelet
+DTSTART;VALUE=DATE:20261209
+DESCRIPTION:Featured Entree(s):\nDutch Waffle w/ Warm Cinnamon Apples & Ch
+ eese Omelet\n\nDaily Choices:\nChicken Burger\nHand-wrapped Bean & Cheese 
+ Burrito\nVeggie Burger [Vegan]\nHome-made Sunbutter & Jelly Sandwich w/ Yo
+ gurt\n\nVegetables:\nRomaine Lettuce\nBaby Carrots\nSweet Corn\n\nFruit:\n
+ Orange Wedges\nFresh Whole Apples\, Small\n\nMilk:\nFat Free Chocolate Mil
+ k\n1% Milk\n\nMisc.:\nKetchup\nHomestyle Ranch Dressing\nMustard Packet\n
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lunch: Cheese Pizza Slice
+DTSTART;VALUE=DATE:20261210
+DESCRIPTION:Featured Entree(s):\nCheese Pizza Slice\n\nDaily Choices:\nChi
+ cken Burger\nHand-wrapped Bean & Cheese Burrito\nVeggie Burger [Vegan]\nHo
+ me-made Sunbutter & Jelly Sandwich w/ Yogurt\n\nVegetables:\nRomaine Lettu
+ ce\nBaby Carrots\nEdamame\n\nFruit:\nSliced Pears\nFresh Whole Apples\, Sm
+ all\n\nMilk:\nFat Free Chocolate Milk\n1% Milk\n\nMisc.:\nKetchup\nHomesty
+ le Ranch Dressing\nMustard Packet\n
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lunch: Italian Meatballs w/ Penne Pasta & Garlic Bread
+DTSTART;VALUE=DATE:20261211
+DESCRIPTION:Featured Entree(s):\nItalian Meatballs w/ Penne Pasta & Garlic
+  Bread\n\nDaily Choices:\nChicken Burger\nHand-wrapped Bean & Cheese Burri
+ to\nVeggie Burger [Vegan]\nHome-made Sunbutter & Jelly Sandwich w/ Yogurt\
+ n\nVegetables:\nRomaine Lettuce\nAssorted Vegetables\nCrunchy Veggies\n\nF
+ ruit:\nFresh Fruit Variety\nFresh Whole Apples\, Small\n\nMilk:\nFat Free 
+ Chocolate Milk\n1% Milk\n\nMisc.:\nKetchup\nHomestyle Ranch Dressing\nMust
+ ard Packet\n
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lunch: Roasted Chicken Drumstick w/ Wheat Roll
+DTSTART;VALUE=DATE:20261214
+DESCRIPTION:Featured Entree(s):\nRoasted Chicken Drumstick w/ Wheat Roll\n
+ Breaded Kickin' Nuggets & Wheat Roll\n\nDaily Choices:\nChicken Burger\nHa
+ nd-wrapped Bean & Cheese Burrito\nHome-made Sunbutter & Jelly Sandwich w/ 
+ Yogurt\nVeggie Burger [Vegan]\n\nVegetables:\nMashed Potatoes\nRomaine Let
+ tuce\nFresh Spinach\nBaby Carrots\n\nFruit:\nApple Slices\nFresh Whole App
+ les\, Small\n\nMilk:\nFat Free Chocolate Milk\n1% Milk\n\nMisc.:\nKetchup\
+ nHomestyle Ranch Dressing\nMustard Packet\n
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lunch: Chicken & Vegetable Dumplings with Teriyaki Glaze & Fried R
+ ice
+DTSTART;VALUE=DATE:20261215
+DESCRIPTION:Featured Entree(s):\nChicken & Vegetable Dumplings with Teriya
+ ki Glaze & Fried Rice\n\nDaily Choices:\nChicken Burger\nHand-wrapped Bean
+  & Cheese Burrito\nVeggie Burger [Vegan]\nHome-made Sunbutter & Jelly Sand
+ wich w/ Yogurt\n\nVegetables:\nRomaine Lettuce\nEdamame\nFresh Spinach\n\n
+ Fruit:\nSliced Yellow Peaches\nFresh Whole Apples\, Small\n\nMilk:\nFat Fr
+ ee Chocolate Milk\n1% Milk\n\nMisc.:\nKetchup\nHomestyle Ranch Dressing\nM
+ ustard Packet\n
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lunch: Ricotta & Mozzarella Stuffed Lasagna & Garlic Bread
+DTSTART;VALUE=DATE:20261216
+DESCRIPTION:Featured Entree(s):\nRicotta & Mozzarella Stuffed Lasagna & Ga
+ rlic Bread\n\nDaily Choices:\nChicken Burger\nHand-wrapped Bean & Cheese B
+ urrito\nVeggie Burger [Vegan]\nHome-made Sunbutter & Jelly Sandwich w/ Yog
+ urt\n\nVegetables:\nRomaine Lettuce\nBaby Carrots\nSweet Corn\n\nFruit:\nO
+ range Wedges\nFresh Whole Apples\, Small\n\nMilk:\nFat Free Chocolate Milk
+ \n1% Milk\n\nMisc.:\nKetchup\nHomestyle Ranch Dressing\nMustard Packet\n
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lunch: Cheesy Garlic Rippers w/ Marinara Dipping Sauce
+DTSTART;VALUE=DATE:20261217
+DESCRIPTION:Featured Entree(s):\nCheesy Garlic Rippers w/ Marinara Dipping
+  Sauce\n\nDaily Choices:\nChicken Burger\nHand-wrapped Bean & Cheese Burri
+ to\nVeggie Burger [Vegan]\nHome-made Sunbutter & Jelly Sandwich w/ Yogurt\
+ n\nVegetables:\nRomaine Lettuce\nEdamame\nBaby Carrots\n\nFruit:\nSliced P
+ ears\nFresh Whole Apples\, Small\n\nMilk:\nFat Free Chocolate Milk\n1% Mil
+ k\n\nMisc.:\nKetchup\nHomestyle Ranch Dressing\nMustard Packet\n
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lunch: Turkey Hot Dog
+DTSTART;VALUE=DATE:20261218
+DESCRIPTION:Featured Entree(s):\nTurkey Hot Dog\n\nDaily Choices:\nChicken
+  Burger\nHand-wrapped Bean & Cheese Burrito\nVeggie Burger [Vegan]\nHome-m
+ ade Sunbutter & Jelly Sandwich w/ Yogurt\n\nVegetables:\nBaked Fries\nRoma
+ ine Lettuce\nRed/Orange Vegetables\nCrunchy Veggies\n\nFruit:\nFresh Fruit
+  Variety\nFresh Whole Apples\, Small\n\nMilk:\nFat Free Chocolate Milk\n1%
+  Milk\n\nMisc.:\nKetchup\nHomestyle Ranch Dressing\nMustard Packet\n
 END:VEVENT
 END:VCALENDAR
